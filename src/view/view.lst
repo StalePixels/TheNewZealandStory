@@ -1,0 +1,7 @@
+view.c
+ring.c
+things.c
+letters.c
+scene.c
+../../lib/gitinit2gameshit/src/copper/sp_copper_load.c
+../../lib/gitinit2gameshit/src/copper/sp_copper_mode.c

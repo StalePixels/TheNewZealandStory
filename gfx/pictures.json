@@ -1,0 +1,2394 @@
+{
+ "regions": [
+  {
+   "name": "program",
+   "page": 48,
+   "first": "0x6000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 16640,
+     "length": 1280
+    },
+    {
+     "file": 1,
+     "offset": 18176,
+     "length": 6144
+    },
+    {
+     "file": 1,
+     "offset": 24576,
+     "length": 6144
+    },
+    {
+     "file": 1,
+     "offset": 30976,
+     "length": 6144
+    },
+    {
+     "file": 1,
+     "offset": 37376,
+     "length": 2816
+    }
+   ]
+  },
+  {
+   "name": "tables",
+   "page": 52,
+   "first": "0xC000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 40192,
+     "length": 3328
+    },
+    {
+     "file": 1,
+     "offset": 43776,
+     "length": 6144
+    },
+    {
+     "file": 1,
+     "offset": 50176,
+     "length": 6144
+    },
+    {
+     "file": 1,
+     "offset": 56576,
+     "length": 256
+    }
+   ]
+  },
+  {
+   "name": "sound",
+   "page": 54,
+   "first": "0xC000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 12544,
+     "length": 4096
+    }
+   ]
+  },
+  {
+   "name": "tiles1",
+   "page": 51,
+   "first": "0x6200",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 141582,
+     "length": 3072
+    }
+   ]
+  },
+  {
+   "name": "tiles2",
+   "page": 51,
+   "first": "0x6200",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 146446,
+     "length": 3072
+    }
+   ]
+  },
+  {
+   "name": "tiles3",
+   "page": 51,
+   "first": "0x6200",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 151310,
+     "length": 3072
+    }
+   ]
+  },
+  {
+   "name": "tiles4",
+   "page": 51,
+   "first": "0x6200",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 156174,
+     "length": 3072
+    }
+   ]
+  },
+  {
+   "name": "tiles5",
+   "page": 51,
+   "first": "0x6200",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 161038,
+     "length": 3072
+    }
+   ]
+  },
+  {
+   "name": "tiles6",
+   "page": 51,
+   "first": "0x6200",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 165902,
+     "length": 3072
+    }
+   ]
+  },
+  {
+   "name": "boss1",
+   "page": 51,
+   "first": "0x7E92",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 170766,
+     "length": 3584
+    }
+   ]
+  },
+  {
+   "name": "boss2",
+   "page": 51,
+   "first": "0x7E92",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 175630,
+     "length": 3584
+    }
+   ]
+  },
+  {
+   "name": "boss3",
+   "page": 51,
+   "first": "0x7E92",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 180494,
+     "length": 3584
+    }
+   ]
+  },
+  {
+   "name": "boss4",
+   "page": 51,
+   "first": "0x7E92",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 185358,
+     "length": 3584
+    }
+   ]
+  },
+  {
+   "name": "ending",
+   "page": 51,
+   "first": "0xD1D6",
+   "pieces": [
+    {
+     "file": 2,
+     "offset": 34574,
+     "length": 4594
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "things",
+   "region": "program",
+   "page": 56,
+   "pages": 8,
+   "pictures": [
+    "things"
+   ]
+  },
+  {
+   "name": "tables",
+   "region": "tables",
+   "page": 48,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "sound",
+   "region": "sound",
+   "page": 48,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "tiles1",
+   "region": "tiles1",
+   "page": 56,
+   "pages": 2,
+   "pictures": [
+    "tiles1"
+   ]
+  },
+  {
+   "name": "tiles2",
+   "region": "tiles2",
+   "page": 56,
+   "pages": 2,
+   "pictures": [
+    "tiles2"
+   ]
+  },
+  {
+   "name": "tiles3",
+   "region": "tiles3",
+   "page": 56,
+   "pages": 2,
+   "pictures": [
+    "tiles3"
+   ]
+  },
+  {
+   "name": "tiles4",
+   "region": "tiles4",
+   "page": 56,
+   "pages": 2,
+   "pictures": [
+    "tiles4"
+   ]
+  },
+  {
+   "name": "tiles5",
+   "region": "tiles5",
+   "page": 56,
+   "pages": 2,
+   "pictures": [
+    "tiles5"
+   ]
+  },
+  {
+   "name": "tiles6",
+   "region": "tiles6",
+   "page": 56,
+   "pages": 2,
+   "pictures": [
+    "tiles6"
+   ]
+  },
+  {
+   "name": "boss1",
+   "region": "boss1",
+   "page": 56,
+   "pages": 4,
+   "pictures": [
+    "boss1"
+   ]
+  },
+  {
+   "name": "boss2",
+   "region": "boss2",
+   "page": 56,
+   "pages": 4,
+   "pictures": [
+    "boss2"
+   ]
+  },
+  {
+   "name": "boss3",
+   "region": "boss3",
+   "page": 56,
+   "pages": 4,
+   "pictures": [
+    "boss3"
+   ]
+  },
+  {
+   "name": "boss4",
+   "region": "boss4",
+   "page": 56,
+   "pages": 4,
+   "pictures": [
+    "boss4"
+   ]
+  },
+  {
+   "name": "ending",
+   "region": "ending",
+   "page": 48,
+   "pages": 0,
+   "pictures": []
+  }
+ ],
+ "sets": [
+  {
+   "name": "things",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "tiles1",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "tiles2",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "tiles3",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "tiles4",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "tiles5",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "tiles6",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "boss1",
+   "first": 192,
+   "count": 64
+  },
+  {
+   "name": "boss2",
+   "first": 192,
+   "count": 64
+  },
+  {
+   "name": "boss3",
+   "first": 192,
+   "count": 64
+  },
+  {
+   "name": "boss4",
+   "first": 192,
+   "count": 64
+  }
+ ],
+ "pictures": [
+  {
+   "id": "things/s001",
+   "region": "program",
+   "address": "0x7E92",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 23,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s002",
+   "region": "program",
+   "address": "0x7EC0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 23,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s003",
+   "region": "program",
+   "address": "0x7EEE",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 22,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s004",
+   "region": "program",
+   "address": "0x7F1A",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 27,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s005",
+   "region": "program",
+   "address": "0x7F50",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s006",
+   "region": "program",
+   "address": "0x7F88",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 23,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s007",
+   "region": "program",
+   "address": "0x7FB6",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 23,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s008",
+   "region": "program",
+   "address": "0x7FFB",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 29,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s009",
+   "region": "program",
+   "address": "0x8035",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 29,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s010",
+   "region": "program",
+   "address": "0x806F",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s011",
+   "region": "program",
+   "address": "0x80A7",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 31,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s012",
+   "region": "program",
+   "address": "0x80E5",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s013",
+   "region": "program",
+   "address": "0x8125",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 31,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s014",
+   "region": "program",
+   "address": "0x8163",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 23,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s015",
+   "region": "program",
+   "address": "0x8191",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 25,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s016",
+   "region": "program",
+   "address": "0x81C3",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s017",
+   "region": "program",
+   "address": "0x81FB",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 27,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s018",
+   "region": "program",
+   "address": "0x8231",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 47,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s019",
+   "region": "program",
+   "address": "0x82ED",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s020",
+   "region": "program",
+   "address": "0x8335",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s021",
+   "region": "program",
+   "address": "0x8375",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s022",
+   "region": "program",
+   "address": "0x83B5",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 29,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s023",
+   "region": "program",
+   "address": "0x83EF",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 25,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s024",
+   "region": "program",
+   "address": "0x8421",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 25,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s025",
+   "region": "program",
+   "address": "0x8453",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 27,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s026",
+   "region": "program",
+   "address": "0x8489",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 24,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s027",
+   "region": "program",
+   "address": "0x84E9",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 22,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s028",
+   "region": "program",
+   "address": "0x8515",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 21,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s029",
+   "region": "program",
+   "address": "0x853F",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 22,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s030",
+   "region": "program",
+   "address": "0x856B",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s031",
+   "region": "program",
+   "address": "0x85A3",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 22,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s032",
+   "region": "program",
+   "address": "0x85CF",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 17,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s033",
+   "region": "program",
+   "address": "0x8602",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s034",
+   "region": "program",
+   "address": "0x8632",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s035",
+   "region": "program",
+   "address": "0x8672",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s036",
+   "region": "program",
+   "address": "0x86D2",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s037",
+   "region": "program",
+   "address": "0x8732",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 31,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s038",
+   "region": "program",
+   "address": "0x8770",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s039",
+   "region": "program",
+   "address": "0x87A8",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 29,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s040",
+   "region": "program",
+   "address": "0x87E2",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s041",
+   "region": "program",
+   "address": "0x881A",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s042",
+   "region": "program",
+   "address": "0x885A",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 27,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s043",
+   "region": "program",
+   "address": "0x8890",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 19,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s044",
+   "region": "program",
+   "address": "0x88B6",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 23,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s045",
+   "region": "program",
+   "address": "0x88E4",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s046",
+   "region": "program",
+   "address": "0x8954",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s047",
+   "region": "program",
+   "address": "0x89D4",
+   "kind": "bitmap",
+   "width_bytes": 8,
+   "height": 10,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s048",
+   "region": "program",
+   "address": "0x8A24",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 35,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s049",
+   "region": "program",
+   "address": "0x8AB0",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 26,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s050",
+   "region": "program",
+   "address": "0x8AFE",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s051",
+   "region": "program",
+   "address": "0x8B2E",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s052",
+   "region": "program",
+   "address": "0x8B5E",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 30,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s053",
+   "region": "program",
+   "address": "0x8BD6",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 30,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s054",
+   "region": "program",
+   "address": "0x8C4E",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s055",
+   "region": "program",
+   "address": "0x8C6E",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s056",
+   "region": "program",
+   "address": "0x8C8E",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s057",
+   "region": "program",
+   "address": "0x8CAE",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 15,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s058",
+   "region": "program",
+   "address": "0x8CCC",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 10,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s059",
+   "region": "program",
+   "address": "0x8CE0",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s060",
+   "region": "program",
+   "address": "0x8D20",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s061",
+   "region": "program",
+   "address": "0x8D60",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 25,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s062",
+   "region": "program",
+   "address": "0x8D92",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s063",
+   "region": "program",
+   "address": "0x8DE6",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s064",
+   "region": "program",
+   "address": "0x8E2E",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s065",
+   "region": "program",
+   "address": "0x8E5E",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 30,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s066",
+   "region": "program",
+   "address": "0x8ED6",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 30,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s067",
+   "region": "program",
+   "address": "0x8F12",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 25,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s068",
+   "region": "program",
+   "address": "0x8F44",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 25,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s069",
+   "region": "program",
+   "address": "0x8F76",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 17,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s070",
+   "region": "program",
+   "address": "0x8F98",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 23,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s071",
+   "region": "program",
+   "address": "0x8FC6",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 21,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s072",
+   "region": "program",
+   "address": "0x8FF0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 18,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s073",
+   "region": "program",
+   "address": "0x9014",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 15,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s074",
+   "region": "program",
+   "address": "0x9032",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 48,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s075",
+   "region": "program",
+   "address": "0x90F2",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 46,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s076",
+   "region": "program",
+   "address": "0x917C",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 45,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s077",
+   "region": "program",
+   "address": "0x91D6",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 25,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s078",
+   "region": "program",
+   "address": "0x9208",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 25,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s079",
+   "region": "program",
+   "address": "0x923A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s080",
+   "region": "program",
+   "address": "0x928E",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 28,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s081",
+   "region": "program",
+   "address": "0x931A",
+   "kind": "bitmap",
+   "width_bytes": 5,
+   "height": 24,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s082",
+   "region": "program",
+   "address": "0x9392",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s083",
+   "region": "program",
+   "address": "0x93B2",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s084",
+   "region": "program",
+   "address": "0x93F2",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s085",
+   "region": "program",
+   "address": "0x9422",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 30,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s086",
+   "region": "program",
+   "address": "0x949A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 24,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s087",
+   "region": "program",
+   "address": "0x94E2",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 25,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s088",
+   "region": "program",
+   "address": "0x9514",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 24,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s089",
+   "region": "program",
+   "address": "0x9544",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s090",
+   "region": "program",
+   "address": "0x9584",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s091",
+   "region": "program",
+   "address": "0x95C4",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s092",
+   "region": "program",
+   "address": "0x9604",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 11,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s093",
+   "region": "program",
+   "address": "0x9630",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 13,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s094",
+   "region": "program",
+   "address": "0x964A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 22,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s095",
+   "region": "program",
+   "address": "0x968C",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s096",
+   "region": "program",
+   "address": "0x96AC",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 32,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s097",
+   "region": "program",
+   "address": "0x96EC",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 13,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s098",
+   "region": "program",
+   "address": "0x9706",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s099",
+   "region": "program",
+   "address": "0x9716",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s100",
+   "region": "program",
+   "address": "0x9726",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s101",
+   "region": "program",
+   "address": "0x9746",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s102",
+   "region": "program",
+   "address": "0x9766",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 5,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s103",
+   "region": "program",
+   "address": "0x9770",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 7,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s104",
+   "region": "program",
+   "address": "0x9777",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 6,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s105",
+   "region": "program",
+   "address": "0x9783",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 7,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s106",
+   "region": "program",
+   "address": "0x9791",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 7,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s107",
+   "region": "program",
+   "address": "0x979F",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 11,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s108",
+   "region": "program",
+   "address": "0x97B5",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s109",
+   "region": "program",
+   "address": "0x97C5",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s110",
+   "region": "program",
+   "address": "0x97E5",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s111",
+   "region": "program",
+   "address": "0x9805",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 8,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s112",
+   "region": "program",
+   "address": "0x9815",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 3,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s113",
+   "region": "program",
+   "address": "0x9818",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 23,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s114",
+   "region": "program",
+   "address": "0x982F",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 7,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s115",
+   "region": "program",
+   "address": "0x983D",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s116",
+   "region": "program",
+   "address": "0x985D",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 15,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s117",
+   "region": "program",
+   "address": "0x987B",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 15,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s118",
+   "region": "program",
+   "address": "0x9899",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s119",
+   "region": "program",
+   "address": "0x98B9",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 13,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s120",
+   "region": "program",
+   "address": "0x98D3",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s121",
+   "region": "program",
+   "address": "0x98F3",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 14,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s122",
+   "region": "program",
+   "address": "0x990F",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s123",
+   "region": "program",
+   "address": "0x992F",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 13,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s124",
+   "region": "program",
+   "address": "0x9949",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 15,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s125",
+   "region": "program",
+   "address": "0x9967",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 8,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s126",
+   "region": "program",
+   "address": "0x9977",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 14,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s127",
+   "region": "program",
+   "address": "0x9993",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 9,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s128",
+   "region": "program",
+   "address": "0x999C",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 15,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s129",
+   "region": "program",
+   "address": "0x99BA",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s130",
+   "region": "program",
+   "address": "0x99CA",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 14,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s131",
+   "region": "program",
+   "address": "0x99E6",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 18,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s132",
+   "region": "program",
+   "address": "0x9A0A",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 10,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s133",
+   "region": "program",
+   "address": "0x9A28",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 10,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s134",
+   "region": "program",
+   "address": "0x9A46",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s135",
+   "region": "program",
+   "address": "0x9A4E",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 11,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s136",
+   "region": "program",
+   "address": "0x9A64",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 12,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s137",
+   "region": "program",
+   "address": "0x9A7C",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 22,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s138",
+   "region": "program",
+   "address": "0x9AA8",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 27,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/s139",
+   "region": "program",
+   "address": "0x9AF9",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 1,
+   "ink": "black",
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "tiles1/set",
+   "region": "tiles1",
+   "address": "0x6200",
+   "kind": "bitmap",
+   "width_bytes": 32,
+   "height": 64,
+   "ink": "black",
+   "sets": [
+    "tiles1"
+   ]
+  },
+  {
+   "id": "tiles2/set",
+   "region": "tiles2",
+   "address": "0x6200",
+   "kind": "bitmap",
+   "width_bytes": 32,
+   "height": 64,
+   "ink": "black",
+   "sets": [
+    "tiles2"
+   ]
+  },
+  {
+   "id": "tiles3/set",
+   "region": "tiles3",
+   "address": "0x6200",
+   "kind": "bitmap",
+   "width_bytes": 32,
+   "height": 64,
+   "ink": "black",
+   "sets": [
+    "tiles3"
+   ]
+  },
+  {
+   "id": "tiles4/set",
+   "region": "tiles4",
+   "address": "0x6200",
+   "kind": "bitmap",
+   "width_bytes": 32,
+   "height": 64,
+   "ink": "black",
+   "sets": [
+    "tiles4"
+   ]
+  },
+  {
+   "id": "tiles5/set",
+   "region": "tiles5",
+   "address": "0x6200",
+   "kind": "bitmap",
+   "width_bytes": 32,
+   "height": 64,
+   "ink": "black",
+   "sets": [
+    "tiles5"
+   ]
+  },
+  {
+   "id": "tiles6/set",
+   "region": "tiles6",
+   "address": "0x6200",
+   "kind": "bitmap",
+   "width_bytes": 32,
+   "height": 64,
+   "ink": "black",
+   "sets": [
+    "tiles6"
+   ]
+  },
+  {
+   "id": "boss1/s20",
+   "region": "boss1",
+   "address": "0x8335",
+   "kind": "bitmap",
+   "width_bytes": 12,
+   "height": 59,
+   "ink": "black",
+   "sets": [
+    "boss1"
+   ]
+  },
+  {
+   "id": "boss1/s21",
+   "region": "boss1",
+   "address": "0x85F9",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 11,
+   "ink": "black",
+   "sets": [
+    "boss1"
+   ]
+  },
+  {
+   "id": "boss1/s22",
+   "region": "boss1",
+   "address": "0x860F",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 11,
+   "ink": "black",
+   "sets": [
+    "boss1"
+   ]
+  },
+  {
+   "id": "boss2/s20",
+   "region": "boss2",
+   "address": "0x8335",
+   "kind": "bitmap",
+   "width_bytes": 11,
+   "height": 53,
+   "ink": "black",
+   "sets": [
+    "boss2"
+   ]
+  },
+  {
+   "id": "boss2/s21",
+   "region": "boss2",
+   "address": "0x857C",
+   "kind": "bitmap",
+   "width_bytes": 16,
+   "height": 56,
+   "ink": "black",
+   "sets": [
+    "boss2"
+   ]
+  },
+  {
+   "id": "boss2/s22",
+   "region": "boss2",
+   "address": "0x88FC",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "ink": "black",
+   "sets": [
+    "boss2"
+   ]
+  },
+  {
+   "id": "boss2/s23",
+   "region": "boss2",
+   "address": "0x891C",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 14,
+   "ink": "black",
+   "sets": [
+    "boss2"
+   ]
+  },
+  {
+   "id": "boss3/s20",
+   "region": "boss3",
+   "address": "0x8335",
+   "kind": "bitmap",
+   "width_bytes": 8,
+   "height": 102,
+   "ink": "black",
+   "sets": [
+    "boss3"
+   ]
+  },
+  {
+   "id": "boss3/s21",
+   "region": "boss3",
+   "address": "0x8665",
+   "kind": "bitmap",
+   "width_bytes": 3,
+   "height": 43,
+   "ink": "black",
+   "sets": [
+    "boss3"
+   ]
+  },
+  {
+   "id": "boss3/s22",
+   "region": "boss3",
+   "address": "0x86E6",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 43,
+   "ink": "black",
+   "sets": [
+    "boss3"
+   ]
+  },
+  {
+   "id": "boss3/s23",
+   "region": "boss3",
+   "address": "0x8792",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 7,
+   "ink": "black",
+   "sets": [
+    "boss3"
+   ]
+  },
+  {
+   "id": "boss3/s24",
+   "region": "boss3",
+   "address": "0x87AE",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 7,
+   "ink": "black",
+   "sets": [
+    "boss3"
+   ]
+  },
+  {
+   "id": "boss4/s20",
+   "region": "boss4",
+   "address": "0x8335",
+   "kind": "bitmap",
+   "width_bytes": 9,
+   "height": 77,
+   "ink": "black",
+   "sets": [
+    "boss4"
+   ]
+  },
+  {
+   "id": "boss4/s21",
+   "region": "boss4",
+   "address": "0x85EA",
+   "kind": "bitmap",
+   "width_bytes": 12,
+   "height": 64,
+   "ink": "black",
+   "sets": [
+    "boss4"
+   ]
+  },
+  {
+   "id": "boss4/s21low",
+   "region": "boss4",
+   "address": "0x88EA",
+   "kind": "bitmap",
+   "width_bytes": 12,
+   "height": 38,
+   "ink": "black",
+   "sets": [
+    "boss4"
+   ]
+  },
+  {
+   "id": "boss4/s22",
+   "region": "boss4",
+   "address": "0x8AB2",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 6,
+   "ink": "black",
+   "sets": [
+    "boss4"
+   ]
+  },
+  {
+   "id": "boss4/s23",
+   "region": "boss4",
+   "address": "0x8792",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 7,
+   "ink": "black",
+   "sets": [
+    "boss4"
+   ]
+  },
+  {
+   "id": "boss4/s24",
+   "region": "boss4",
+   "address": "0x87AE",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 7,
+   "ink": "black",
+   "sets": [
+    "boss4"
+   ]
+  }
+ ],
+ "data": [
+  {
+   "id": "hatch",
+   "region": "program",
+   "address": "0xB14E",
+   "length": 12
+  },
+  {
+   "id": "spawn",
+   "region": "program",
+   "address": "0xB244",
+   "length": 10
+  },
+  {
+   "id": "arena",
+   "region": "program",
+   "address": "0xB417",
+   "length": 16
+  },
+  {
+   "id": "sprites",
+   "region": "program",
+   "address": "0x9AFA",
+   "length": 840
+  },
+  {
+   "id": "gifts",
+   "region": "tables",
+   "address": "0xCABE",
+   "length": 8
+  },
+  {
+   "id": "texts",
+   "region": "tables",
+   "address": "0xD13A",
+   "length": 209
+  },
+  {
+   "id": "menu",
+   "region": "tables",
+   "address": "0xDFBC",
+   "length": 368
+  },
+  {
+   "id": "font",
+   "region": "tables",
+   "address": "0xFC00",
+   "length": 510
+  }
+ ]
+}
