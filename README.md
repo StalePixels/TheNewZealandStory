@@ -4,6 +4,18 @@ The New Zealand Story of 1989 for the ZX Spectrum, by Choice for Ocean, as a pro
 
 <img src="docs/screenshots/seal.png" width="256" height="192" alt="Tiki and the leopard seal in front of snowy mountains"> <img src="docs/screenshots/coast.png" width="256" height="192" alt="Tiki jumps by a wall of blocks at the coast"> <img src="docs/screenshots/cave.png" width="256" height="192" alt="Tiki dives below a waterfall in a cave">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [The New Zealand Story Enhancer](https://spun.nextbestnetwork.com/catalogue/29znyo). On a Next with SPUN:
+
+```
+.spun get 29znyo
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/29znyo/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/the_new_zealand_story](https://www.stalepixels.com/dev/spooge/the_new_zealand_story/).
+
+## The story
+
 A leopard seal took the kiwis and sells them. Tiki got away. Help him to the cage at the end of each level.
 
 ## What you need
